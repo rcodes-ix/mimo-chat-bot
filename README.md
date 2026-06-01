@@ -64,6 +64,3 @@ python MimoBot.py
 * Enhance memory validation system
 * Build a UI interface
 
-## Author
-
-Created by Rekik Samson as a Python chatbot project.
